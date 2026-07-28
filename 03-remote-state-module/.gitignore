@@ -1,0 +1,18 @@
+# Terraform downloads provider plugins into this directory.
+# Provider binaries are platform-specific and must not be committed.
+**/.terraform/*
+
+# Terraform State may contain infrastructure IDs, passwords and secrets.
+# State files must remain outside Git.
+*.tfstate
+*.tfstate.*
+
+# Saved Terraform plans are local binary artifacts.
+*.tfplan
+
+# Terraform crash logs must not be committed.
+crash.log
+crash.*.log
+
+# Do not ignore .terraform.lock.hcl.
+# The lock file pins the exact provider versions used by the project.
