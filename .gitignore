@@ -1,0 +1,12 @@
+# Ignore Terraform local working directories and downloaded providers.
+**/.terraform/**
+
+# Ignore Terraform State files.
+*.tfstate
+*.tfstate.*
+
+# Ignore saved binary plans.
+*.tfplan
+
+# Keep the provider lock files under version control.
+!.terraform.lock.hcl
